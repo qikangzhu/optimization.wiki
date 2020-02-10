@@ -17,6 +17,5 @@ General convex optimization
 
 Local optimization
 
-
-
+randomized algorithms
 
